@@ -1,10 +1,14 @@
 ### Hi, I'm Bob 👋
 
-Mobile developer (Flutter) who builds tools to make AI coding agents easier to watch, steer and trust — mostly for [OpenCode](https://opencode.ai).
+**Founder of Skill Issues Lab** · Flutter developer
 
-#### 🛠 Working on
+Someone told me “skill issue.” I thought they were suggesting a company name.
 
-**[opendeck](https://github.com/ptthien1012/opencode-opendeck)** — a live mission-control dashboard for the OpenCode TUI: context gauge, a live tree of running subagents, pending approvals, git and files changed per agent, diff and usage pages.
+#### 🧪 From the lab
+
+I asked an AI agent to fix a typo. It opened 14 files and started thinking about architecture. I wanted to know what it was doing, so I built a dashboard.
+
+**[opendeck](https://github.com/ptthien1012/opencode-opendeck)** lets you watch agents work inside [OpenCode](https://opencode.ai), review their diffs, and catch a “quick refactor” while it still needs your approval.
 
 <a href="https://github.com/ptthien1012/opencode-opendeck"><img src="https://raw.githubusercontent.com/ptthien1012/opencode-opendeck/master/docs/demo.gif" alt="opendeck demo" width="640"></a>
 
